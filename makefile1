@@ -1,0 +1,13 @@
+all: big2.exe fact.exe
+
+big2.exe: big2.o
+	gcc -o big2.exe big2.o
+
+fact.exe: fact.o
+	gcc -o fact.exe fact.o
+
+big2.o: big2.c
+	gcc -c big2.c
+
+fact.o: fact.c
+	 gcc -c fact.c
